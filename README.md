@@ -1,4 +1,4 @@
-# loadbalancer
+# HTTP Load Balancer
 
 ![CI](https://github.com/farzan-shams/loadbalancer/actions/workflows/ci.yml/badge.svg)
 ![Go Version](https://img.shields.io/badge/go-1.22%2B-00ADD8?logo=go)
