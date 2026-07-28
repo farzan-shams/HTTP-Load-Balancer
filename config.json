@@ -1,0 +1,22 @@
+{
+  "listen_addr": ":8080",
+  "backends": [
+    "http://localhost:9001",
+    "http://localhost:9002",
+    "http://localhost:9003"
+  ],
+  "algorithm": "least_connections",
+  "health_check_path": "/health",
+  "health_check_interval": "3s",
+  "health_check_timeout": "1s",
+  "backend_timeout": "5s",
+  "max_retries": 2,
+  "rate_limit_per_second": 20,
+  "rate_limit_burst": 40,
+  "enable_gzip": true,
+  "tls": {
+    "enabled": false,
+    "cert_file": "",
+    "key_file": ""
+  }
+}

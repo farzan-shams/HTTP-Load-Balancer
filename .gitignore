@@ -1,0 +1,28 @@
+# Build artifacts
+bin/
+*.exe
+*.test
+*.out
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Local logs from running the demo
+*.log
+
+# Local config overrides (keep config.json as the tracked example,
+# but let people have a personal one that doesn't get committed)
+config.local.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# TLS certs generated for local testing - never commit real or test keys
+*.pem
+*.key
+*.crt
